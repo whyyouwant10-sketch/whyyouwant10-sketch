@@ -1,11 +1,12 @@
 # Cricm
 
-**Local-first AI tooling: MCP, LLM evaluation, structured output, and agent safety.**
+**Local-first AI tooling and focused desktop and mobile apps.**
 
 I build small, deterministic, inspectable developer tools for working with
-language models and agents. Everything is designed to run offline by default,
-fail closed, and be easy to review: no hidden network calls, no silent data
-mutation, and no credentials required to try a project.
+language models and agents, plus a few polished end-user apps. Everything is
+designed to run offline by default, fail closed, and be easy to review: no
+hidden network calls, no silent data mutation, and no credentials required to
+try a project.
 
 ---
 
@@ -13,15 +14,17 @@ mutation, and no credentials required to try a project.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| [**Twilight**](https://github.com/whyyouwant10-sketch/twilight) | Focused, open-source Twitch client for Linux and Windows: live discovery, HLS playback, chat, favorites, archives, and a deterministic demo fallback. | TypeScript |
+| [**NetScope**](https://github.com/whyyouwant10-sketch/NetScope) | Android network monitoring app for inspecting live connection and traffic data. | Kotlin |
 | [**agent-guard**](https://github.com/whyyouwant10-sketch/agent-guard) | Non-executing, deny-by-default command policy engine for agents. Evaluates requests against a TOML/JSON policy and writes a JSONL audit trail without ever spawning a process. | Rust |
 | [**mcp-shield**](https://github.com/whyyouwant10-sketch/mcp-shield) | Static, non-executing security scanner for MCP and tool definitions. Reports explainable findings with stable rule IDs and bounded evidence. | Python |
 | [**jsonguard**](https://github.com/whyyouwant10-sketch/jsonguard) | Safe extraction and JSON Schema validation of structured model output, with duplicate-key detection and bounded, auditable repairs. | TypeScript |
-| [**mcp-forge**](https://github.com/whyyouwant10-sketch/mcp-forge) | Deterministic generator that turns OpenAPI 3 specs into TypeScript MCP server skeletons. | TypeScript |
 | [**llm-cache**](https://github.com/whyyouwant10-sketch/llm-cache) | Local SQLite cache and proxy for OpenAI-compatible requests, with semantic cache keys and cost statistics. | Go |
-| [**ragpocket**](https://github.com/whyyouwant10-sketch/ragpocket) | Local BM25 retrieval over folders with deterministic citations and optional embedding plugins. | Python |
 
 ## More projects
 
+- [**mcp-forge**](https://github.com/whyyouwant10-sketch/mcp-forge) — Deterministic generator that turns OpenAPI 3 specs into TypeScript MCP server skeletons. `TypeScript`
+- [**ragpocket**](https://github.com/whyyouwant10-sketch/ragpocket) — Local BM25 retrieval over folders with deterministic citations and optional embedding plugins. `Python`
 - [**evalkit**](https://github.com/whyyouwant10-sketch/evalkit) — Fixture-driven, offline LLM evaluation harness with YAML cases, mock providers, and HTML reports. `Python`
 - [**mcp-probe**](https://github.com/whyyouwant10-sketch/mcp-probe) — Fixture-first MCP inspection, schema validation, fuzzing, and session replay. `TypeScript`
 - [**promptlint**](https://github.com/whyyouwant10-sketch/promptlint) — Offline prompt linter for unresolved variables, contradictory instructions, and injection patterns. `Python`
@@ -30,7 +33,6 @@ mutation, and no credentials required to try a project.
 - [**modelfit**](https://github.com/whyyouwant10-sketch/modelfit) — Offline GGUF memory-fit and rough decode-speed estimator for local models. `Python`
 - [**morphmenu**](https://github.com/whyyouwant10-sketch/morphmenu) — Safe, dry-run-first file conversion planner and executor. `Python`
 - [**tokencost**](https://github.com/whyyouwant10-sketch/tokencost) — Provider-neutral token and model cost estimation. `Python`
-- [**NetScope**](https://github.com/whyyouwant10-sketch/NetScope) — Android network monitoring app. `Kotlin`
 
 ## How I build
 
