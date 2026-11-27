@@ -14,7 +14,7 @@ try a project.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**Twilight**](https://github.com/whyyouwant10-sketch/twilight) | Focused, open-source Twitch client for Linux and Windows: live discovery, HLS playback, chat, favorites, archives, and a deterministic demo fallback. | TypeScript |
+| [**Twilight**](https://github.com/whyyouwant10-sketch/twilight) | Focused, open-source Twitch client for Linux and Windows: live discovery, HLS playback, chat, favorites, archives, and a deterministic demo fallback, mo ads. | TypeScript |
 | [**NetScope**](https://github.com/whyyouwant10-sketch/NetScope) | Android network monitoring app for inspecting live connection and traffic data. | Kotlin |
 | [**agent-guard**](https://github.com/whyyouwant10-sketch/agent-guard) | Non-executing, deny-by-default command policy engine for agents. Evaluates requests against a TOML/JSON policy and writes a JSONL audit trail without ever spawning a process. | Rust |
 | [**mcp-shield**](https://github.com/whyyouwant10-sketch/mcp-shield) | Static, non-executing security scanner for MCP and tool definitions. Reports explainable findings with stable rule IDs and bounded evidence. | Python |
